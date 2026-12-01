@@ -1,0 +1,51 @@
+# Common pages & navigation
+admin
+login
+logout
+register
+signup
+dashboard
+profile
+settings
+account
+home
+index
+about
+contact
+help
+faq
+search
+
+# API & documentation
+api
+api/v1
+api/v2
+graphql
+swagger
+docs
+openapi.json
+health
+status
+metrics
+
+# Assets & uploads
+assets
+static
+uploads
+images
+img
+media
+files
+downloads
+backup
+backups
+
+# Common config & metadata files
+robots.txt
+sitemap.xml
+.well-known/security.txt
+favicon.ico
+config
+debug
+test
+dev
