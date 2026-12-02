@@ -1,0 +1,53 @@
+# Common infrastructure & web
+www
+mail
+webmail
+smtp
+pop
+imap
+ftp
+sftp
+vpn
+remote
+portal
+
+# API & Development
+api
+api-v1
+api-v2
+dev
+stage
+staging
+test
+testing
+beta
+sandbox
+demo
+
+# Admin & Monitoring
+admin
+panel
+dashboard
+cpanel
+status
+monitor
+grafana
+jenkins
+gitlab
+git
+
+# Static & Assets
+cdn
+static
+assets
+media
+img
+images
+files
+docs
+blog
+shop
+support
+
+# Edge cases for parser testing (should be skipped or fail)
+nonexistent-sub-99999
